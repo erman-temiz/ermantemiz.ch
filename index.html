@@ -217,21 +217,14 @@ h3{font-size:1.25rem;font-weight:700;font-stretch:88%;line-height:1.2}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{font-family:var(--mono);font-size:.74rem;padding:4px 9px;border:1px solid var(--line);background:var(--surface)}
 
-/* certificates */
-.certs{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
-@media (max-width:860px){.certs{grid-template-columns:1fr}}
-.cert{background:var(--surface);border:1px solid var(--line);padding:26px;display:flex;gap:24px;align-items:center;min-width:0}
-.cert > *{min-width:0}
-.cert-badge{flex:none;display:block;width:112px;height:112px;border-radius:50%;transition:transform .15s}
-a.cert-badge:hover{transform:scale(1.04)}
-.cert-badge img{display:block;width:112px;height:112px}
-.cert-mark{flex:none;width:112px;height:112px;border-radius:50%;border:2px solid var(--accent);display:grid;place-content:center;text-align:center;font-family:var(--display);font-weight:800;font-stretch:80%;line-height:1.05;color:var(--accent)}
-.cert-mark b{display:block;font-size:1.6rem}
-.cert-mark span{display:block;font-family:var(--mono);font-size:.62rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;margin-top:4px}
-.cert .code{font-family:var(--mono);font-size:.72rem;color:var(--accent);letter-spacing:.06em;margin-bottom:6px}
-.cert p{color:var(--muted);font-size:.92rem;margin-top:6px}
-.cert-verify{display:inline-block;margin-top:10px;font-family:var(--mono);font-size:.78rem;font-weight:500;text-decoration:none;border-bottom:1px solid currentColor}
-@media (max-width:480px){.cert{flex-direction:column;align-items:flex-start}}
+/* hero certificate */
+.hero-cert{display:inline-flex;align-items:center;gap:12px;margin-top:22px;padding:7px 16px 7px 7px;border:1px solid var(--band-line);background:rgba(8,30,37,.55);color:var(--band-ink);text-decoration:none;transition:border-color .15s}
+.hero-cert:hover{border-color:var(--band-ink)}
+.hero-cert img{width:52px;height:52px;display:block;flex:none}
+.hero-cert b{display:block;font-family:var(--display);font-stretch:80%;font-weight:700;font-size:1rem;line-height:1.15}
+.hero-cert .hc-txt{display:block;min-width:0}
+.hero-cert .hc-sub{display:block;font-size:.76rem;color:var(--band-muted)}
+.hero-cert .hc-sub em{font-style:normal;color:var(--signal)}
 /* process */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;list-style:none;margin:0;padding:0;counter-reset:s}
 @media (max-width:900px){.steps{grid-template-columns:1fr 1fr}}
@@ -332,6 +325,10 @@ footer{background:var(--surface);border-top:1px solid var(--line)}
           <div><b>Six Sigma</b><span>Green Belt</span></div>
           <div><b>Mitglied</b><span>Swiss Engineering STV · PMI · GPM</span></div>
         </div>
+        <a class="hero-cert" href="https://education.buildingsmart.org/registry/" target="_blank" rel="noopener" title="Zertifikat im buildingSMART-Registry prüfen" data-goatcounter-click="zertifikat-buildingsmart-hero">
+          <img src="img/buildingsmart-foundation.png" alt="Badge buildingSMART Professional Certification – Foundation" width="52" height="52">
+          <span class="hc-txt"><b>buildingSMART Professional Certification – Foundation (openBIM), 2026</b><span class="hc-sub">Zertifiziert · <em>im Registry prüfen →</em></span></span>
+        </a>
       </div>
     </div>
   </section>
@@ -657,36 +654,6 @@ footer{background:var(--surface);border-top:1px solid var(--line)}
           <div><h4>Sprachen</h4><div class="chips"><span class="chip">Deutsch</span><span class="chip">Türkisch</span><span class="chip">Englisch</span></div></div>
           <div><h4>Mitgliedschaften</h4><div class="chips"><span class="chip">Swiss Engineering STV</span><span class="chip">PMI</span><span class="chip">GPM</span></div></div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="blk" id="zertifikate">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><div class="kicker">Zertifikate</div><h2>Geprüftes Methodenwissen</h2></div>
-        <p>Qualitätsmethodik und openBIM – international anerkannt und öffentlich überprüfbar.</p>
-      </div>
-      <div class="certs">
-        <article class="cert">
-          <a class="cert-badge" href="https://education.buildingsmart.org/registry/" target="_blank" rel="noopener" title="Zertifikat im buildingSMART-Registry prüfen" data-goatcounter-click="zertifikat-buildingsmart-badge">
-            <img src="img/buildingsmart-foundation.png" alt="Badge buildingSMART Professional Certification – Foundation" width="112" height="112" loading="lazy">
-          </a>
-          <div>
-            <div class="code">C-01 · 2026</div>
-            <h3>buildingSMART Professional Certification – Foundation (openBIM), 2026</h3>
-            <p>buildingSMART International · openBIM-Grundlagen: IFC, BCF und BIM-Prozesse</p>
-            <a class="cert-verify" href="https://education.buildingsmart.org/registry/" target="_blank" rel="noopener" data-goatcounter-click="zertifikat-buildingsmart-link">Im Registry prüfen →</a>
-          </div>
-        </article>
-        <article class="cert">
-          <div class="cert-mark" aria-hidden="true"><b>6σ</b><span>Green Belt</span></div>
-          <div>
-            <div class="code">C-02</div>
-            <h3>Six Sigma Green Belt</h3>
-            <p>Prozessverbesserung nach DMAIC – angewendet in der Qualitätssicherung bei ZF Friedrichshafen AG</p>
-          </div>
-        </article>
       </div>
     </div>
   </section>
