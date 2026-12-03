@@ -724,10 +724,7 @@ T = [
  "'Copied.'",
  "'Kopyalandı.'"),
 # Zertifikat im Hero
-('title="Zertifikat im buildingSMART-Registry prüfen"',
- 'title="Verify certificate in the buildingSMART registry"',
- 'title="Sertifikayı buildingSMART kayıt sisteminde doğrula"'),
-('<span class="hc-sub">Zertifiziert · <em>im Registry prüfen →</em></span>',
- '<span class="hc-sub">Certified · <em>verify in registry →</em></span>',
- '<span class="hc-sub">Sertifikalı · <em>kayıtta doğrula →</em></span>'),
+('<span class="hc-sub">Zertifiziert · Dezember 2026</span>',
+ '<span class="hc-sub">Certified · December 2026</span>',
+ '<span class="hc-sub">Sertifikalı · Aralık 2026</span>'),
 ]
