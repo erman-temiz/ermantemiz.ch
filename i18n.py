@@ -432,9 +432,9 @@ T = [
 ('<span>Wirtschaftsingenieur</span>',
  '<span>Industrial engineering</span>',
  '<span>Endüstri mühendisi</span>'),
-('<small>Berufserfahrung bei</small>',
- '<small>Experience at</small>',
- '<small>Çalıştığım firmalar</small>'),
+('<small>Projekterfahrung bei</small>',
+ '<small>Project experience at</small>',
+ '<small>Proje deneyimi</small>'),
 ('<div class="kicker">Leistungen</div><h2>Drei Wege, wie ich Ihr Projekt voranbringe</h2>',
  '<div class="kicker">Services</div><h2>Three ways I move your project forward</h2>',
  '<div class="kicker">Hizmetler</div><h2>Projenizi ilerletmenin üç yolu</h2>'),
@@ -727,4 +727,20 @@ T = [
 ('<span class="hc-sub">Zertifiziert · Dezember 2026</span>',
  '<span class="hc-sub">Certified · December 2026</span>',
  '<span class="hc-sub">Sertifikalı · Aralık 2026</span>'),
+# Effekte: wechselnde Hero-Headline
+('<span>Projekt stockt?</span>','<span>Project stalled?</span>','<span>Proje tıkandı mı?</span>'),
+('<span>Projektleiter fällt aus?</span>','<span>Project manager out?</span>','<span>Proje yöneticisi mi yok?</span>'),
+('<span>Kapazität fehlt?</span>','<span>Short on capacity?</span>','<span>Kapasite mi yetmiyor?</span>'),
+('<span>Ich übernehme.</span>','<span>I take over.</span>','<span>Ben devralırım.</span>'),
+("h.textContent='↔ Logo anstossen'","h.textContent='↔ Give the logo a push'","h.textContent='↔ Logoyu sallayın'"),
+# Hochschulzertifikat THD
+('<b>Hochschulzertifikat Lean Management &amp; Six Sigma Green Belt</b>','<b>University certificate Lean Management &amp; Six Sigma Green Belt</b>','<b>Lean Yönetimi &amp; Six Sigma Green Belt üniversite sertifikası</b>'),
+('<span class="hc-sub">Technische Hochschule Deggendorf · Januar 2023</span>','<span class="hc-sub">Deggendorf Institute of Technology · January 2023</span>','<span class="hc-sub">Deggendorf Teknik Üniversitesi · Ocak 2023</span>'),
+# Werdegang-Drehregler
+('data-go="Zum Projektbeispiel →" data-none="Ohne Projektbeispiel"','data-go="See project example →" data-none="No project example"','data-go="Proje örneğine git →" data-none="Proje örneği yok"'),
+('<div class="kicker">Werdegang</div>','<div class="kicker">Career</div>','<div class="kicker">Kariyer</div>'),
+('<h2>Zehn Jahre. Ein Dreh.</h2>','<h2>Ten years. One turn.</h2>','<h2>On yıl. Tek dönüş.</h2>'),
+('<p>Drehen Sie am Regler: Jede Raststufe zeigt eine Station mit Zeitraum, Unternehmen und Rolle.</p>','<p>Turn the dial: each step shows one position with period, company and role.</p>','<p>Düğmeyi çevirin: her kademe bir görevi dönem, şirket ve rolüyle gösterir.</p>'),
+('aria-label="Werdegang"','aria-label="Career"','aria-label="Kariyer"'),
+('<p class="dial-hint" aria-hidden="true">↻ Drehen · ← → Tasten</p>','<p class="dial-hint" aria-hidden="true">↻ Turn · ← → keys</p>','<p class="dial-hint" aria-hidden="true">↻ Çevirin · ← → tuşları</p>'),
 ]
